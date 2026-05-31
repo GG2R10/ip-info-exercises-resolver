@@ -6,6 +6,8 @@
 `python ipexercisesolver.py`
 
 ## format
-`192.168.1.1/24`
+`192.168.1.1/24` 
+
 `192.168.1.1/255.255.0.0`
+
 `192.168.1.1` -> Uses default mask
