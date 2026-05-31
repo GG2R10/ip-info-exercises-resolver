@@ -1,6 +1,8 @@
 # How to use
 `git clone https://github.com/GG2R10/ip-info-exercises-resolver`
+
 `cd ip-info-exercise-resolver`
+
 `python ipexercisesolver.py`
 
 ## format
